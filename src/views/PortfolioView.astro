@@ -122,7 +122,7 @@ const t = ui[lang].portfolio;
     const onLoad = () => {
       if (loaded) return;
       loaded = true; clearTimeout(timer);
-      // Mismo origen (ambos en martzian.github.io): comprobamos que realmente hay contenido
+      // Mismo origen (ambos en martzian.com): comprobamos que realmente hay contenido
       try {
         const doc = frame.contentDocument;
         if (doc && doc.readyState !== 'loading' && !doc.body?.childElementCount) { set('gate'); return; }

@@ -25,5 +25,5 @@ export function youtubeId(value: string): string {
 }
 
 export function absolute(site: URL | undefined, path: string): string {
-  return new URL(path, site ?? 'https://martzian.github.io').href;
+  return new URL(path, site ?? 'https://martzian.com').href;
 }

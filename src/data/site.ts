@@ -2,7 +2,7 @@
 export const site = {
   name: 'Martzian',
   youtube: 'https://www.youtube.com/@TheMartzian',
-  portfolio: 'https://martzian.github.io/Portfolio/',
+  portfolio: 'https://martzian.com/Portfolio/',
   // Otras redes (se añaden al schema "sameAs" para que Google relacione los perfiles).
   socials: [] as { label: string; url: string }[],
 

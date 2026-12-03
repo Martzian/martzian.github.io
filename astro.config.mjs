@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 // SITE y BASE se pueden sobreescribir desde el workflow de GitHub Actions.
 // - Repo "martzian.github.io"  → https://martzian.github.io/        (BASE = "/")   ← recomendado para SEO
 // - Repo con otro nombre, p.ej. "Martzian" → https://martzian.github.io/Martzian/ (BASE = "/Martzian")
-const SITE = process.env.SITE ?? 'https://martzian.github.io';
+const SITE = process.env.SITE ?? 'https://martzian.com';
 const BASE = process.env.BASE ?? '/';
 
 export default defineConfig({
